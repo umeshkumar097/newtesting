@@ -1,0 +1,135 @@
+{
+  "identity": {
+    "designer": "E1",
+    "style": "Swiss Minimalist SaaS",
+    "tone": "Authoritative, Clear, Trustworthy",
+    "mission": "Create a high-conversion, no-nonsense real estate tool that feels professional and distinct."
+  },
+  "typography": {
+    "headings": {
+      "family": "Manrope",
+      "weights": ["600", "700", "800"],
+      "tracking": "tracking-tight",
+      "style": "Modern, Geometric, Sturdy",
+      "usage": "All headings (H1-H6). Use 'font-manrope'."
+    },
+    "body": {
+      "family": "Inter",
+      "weights": ["400", "500"],
+      "tracking": "tracking-normal",
+      "style": "Legible, Functional",
+      "usage": "All body text, inputs, and dense data. Use 'font-inter'."
+    },
+    "mono": {
+      "family": "JetBrains Mono",
+      "usage": "Data values, IDs, Plot Numbers. Use 'font-mono'."
+    }
+  },
+  "colors": {
+    "background": {
+      "primary": "#FDFDFD",
+      "secondary": "#F1F5F9",
+      "surface": "#FFFFFF",
+      "dark_section": "#0F172A"
+    },
+    "text": {
+      "primary": "#0F172A",
+      "secondary": "#475569",
+      "muted": "#94A3B8",
+      "inverse": "#FFFFFF"
+    },
+    "brand": {
+      "primary": "#1E293B",
+      "accent": "#2563EB",
+      "hover": "#1E40AF"
+    },
+    "status": {
+      "available": {
+        "bg": "#DCFCE7",
+        "text": "#166534",
+        "indicator": "#22C55E"
+      },
+      "booked": {
+        "bg": "#FEF9C3",
+        "text": "#854D0E",
+        "indicator": "#EAB308"
+      },
+      "sold": {
+        "bg": "#FEE2E2",
+        "text": "#991B1B",
+        "indicator": "#EF4444"
+      }
+    }
+  },
+  "layout_strategies": {
+    "landing_page": {
+      "grid": "Tetris Grid (Bento)",
+      "spacing": "Generous (p-12 to p-24)",
+      "container": "max-w-7xl mx-auto",
+      "sections": [
+        "Hero: Left-aligned bold typography, subtle map texture background.",
+        "Problem: Grid of 3 cards with iconography.",
+        "Solution: Interactive-looking 'Plot Status' demo (Green/Yellow/Red indicators).",
+        "Trust: 'Who it's for' section with high-quality imagery.",
+        "Action: Minimalist Signup Form (Shadcn customized)."
+      ]
+    },
+    "dashboard": {
+      "grid": "High Density Grid",
+      "spacing": "Compact (p-4 to p-6)",
+      "style": "Cardless or subtle border-only cards.",
+      "components": "Shadcn Table, Badges, Metrics."
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-slate-900 text-white hover:bg-slate-800 rounded-lg px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl transition-all",
+      "secondary": "bg-white text-slate-900 border border-slate-200 hover:bg-slate-50 rounded-lg px-6 py-4 font-medium"
+    },
+    "cards": {
+      "feature": "bg-white border border-slate-100 rounded-2xl p-8 shadow-sm hover:shadow-md transition-all hover:-translate-y-1",
+      "metric": "bg-white border border-slate-200 rounded-xl p-4 flex flex-col justify-between"
+    },
+    "inputs": {
+      "style": "bg-slate-50 border-slate-200 focus:border-slate-900 focus:ring-slate-900/20 rounded-lg h-12"
+    },
+    "visual_enhancers": {
+      "gradients": "None. Use solid colors or extremely subtle radial fades for depth.",
+      "shadows": "shadow-sm for UI elements, shadow-2xl for 'floating' hero images.",
+      "borders": "1px solid slate-100 for separation. No heavy dividers."
+    }
+  },
+  "images": {
+    "hero_bg": {
+      "url": "https://images.unsplash.com/photo-1586626277605-7720525d251a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDR8MHwxfHNlYXJjaHwzfHxtaW5pbWFsaXN0JTIwY2l0eSUyMG1hcCUyMHZlY3RvciUyMGFydCUyMHdoaXRlJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3NzA1NjAyNTZ8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Subtle map texture for Hero background. Use with low opacity (10%) and overlay."
+    },
+    "construction_worker": {
+      "url": "https://images.unsplash.com/photo-1759922378219-1d31edb644f4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA0MTJ8MHwxfHNlYXJjaHwzfHxJbmRpYW4lMjBjaXZpbCUyMGVuZ2luZWVyJTIwY29uc3RydWN0aW9uJTIwc2l0ZSUyMGhlbG1ldHxlbnwwfHx8fDE3NzA1NjAyNTR8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Professional engineer on site. Use in 'Who It's For' section."
+    },
+    "apartment_building": {
+      "url": "https://images.unsplash.com/photo-1670915199061-ad437b2790aa?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzV8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBsdXh1cnklMjBhcGFydG1lbnQlMjBidWlsZGluZyUyMGV4dGVyaW9yJTIwaW5kaWElMjBkYXl8ZW58MHx8fHwxNzcwNTYwMjU1fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Modern apartment building. Use for 'Solution' or 'Context' visual."
+    }
+  },
+  "instructions_to_main_agent": [
+    "Install 'lucide-react' for icons.",
+    "Install 'clsx' and 'tailwind-merge' for utility classes.",
+    "Use 'Manrope' from Google Fonts via 'next/font' or standard CSS import.",
+    "CRITICAL: Do NOT use 'Inter' for headings. Only for body.",
+    "The 'Plot Status' visualization is the key visual hook. Build a CSS Grid representation of a plot map with Green/Yellow/Red cells.",
+    "Admin Dashboard must be 'Route Protected' (simulate auth or keep simple for MVP).",
+    "Store leads in MongoDB 'leads' collection.",
+    "Ensure 'SiteBoard' branding is prominent in the Header.",
+    "Footer must say 'Powered by Aiclex Technologies'.",
+    "Use 'sonner' for toast notifications on form success."
+  ],
+  "universal_guidelines": [
+    "Don't make generic centered layouts. Use asymmetry.",
+    "Every interaction needs micro-animations (hover, focus).",
+    "Use 2-3x more spacing than typical designs.",
+    "Never use AI assistant emojis.",
+    "All interactive elements MUST include 'data-testid'."
+  ]
+}
